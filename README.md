@@ -2,11 +2,11 @@
 
 <div align="center">
 
-### Data Analytics | Business Intelligence | Desenvolvimento Web
+### Sustentação de Sistemas | Data Analytics & BI | Desenvolvimento Web
 
 **Bacharel em Sistemas de Informação**
 
-*Transformando dados em informações estratégicas e tecnologia em soluções digitais.*
+*Conectando análise de dados, sustentação de sistemas e desenvolvimento web para resolver problemas e gerar valor.*
 
 <a href="https://www.linkedin.com/in/filliperibeiro/">
   <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
@@ -24,17 +24,22 @@
 
 ## 🚀 Sobre mim
 
-Sou **bacharel em Sistemas de Informação**, com interesse em Análise de Dados, Business Intelligence e Desenvolvimento de Sistemas.
+Sou **bacharel em Sistemas de Informação**, com experiência em **Suporte Técnico (N1/N2)** e foco em **Sustentação de Sistemas, Análise de Dados e Desenvolvimento Web**.
 
-Atualmente, direciono meu desenvolvimento profissional para **Análise de Dados e BI**, aprofundando conhecimentos em SQL, Power BI, Power Query, DAX e Excel.
+Atuo na investigação e resolução de incidentes de ponta a ponta, utilizando **SQL (MySQL)** para diagnóstico de inconsistências, análise de logs e validação de integrações via **APIs REST**. Na frente de dados e BI, aplico **Power BI, Power Query, DAX e Excel** para estruturar indicadores e apoiar tomadas de decisão.
 
-Também desenvolvo projetos web utilizando HTML, CSS, JavaScript e Java, explorando interfaces modernas, integração de sistemas e experiência do usuário.
-
-Meu objetivo é unir conhecimento técnico, pensamento analítico e visão de negócios para transformar dados em informações relevantes e desenvolver soluções que gerem valor.
+Também desenvolvo aplicações e interfaces web com **HTML, CSS, JavaScript e Java**, unindo visão analítica, organização de processos e foco na experiência do usuário.
 
 ---
 
 ## 🛠️ Tecnologias e ferramentas
+
+### 🛠️ Sustentação, Integrações e Processos
+
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![ITIL / ITSM](https://img.shields.io/badge/ITIL_4_%7C_ITSM-2563EB?style=for-the-badge)
 
 ### 📊 Dados e Business Intelligence
 
@@ -64,7 +69,24 @@ Meu objetivo é unir conhecimento técnico, pensamento analítico e visão de ne
 
 ## 🌟 Projetos em destaque
 
-### 📊 01 — Análise de Vendas | Business Intelligence
+### 🛠️ 01 — Sustentação de Sistemas & Diagnóstico SQL | Suporte Técnico N2
+
+Repositório de estudos de caso práticos focado em investigação de incidentes, análise de causa raiz (RCA), diagnóstico via banco de dados relacional e documentação de processos (ITSM).
+
+**Principais entregas:**
+- Consultas SQL de diagnóstico (`JOIN`, `GROUP BY`, `HAVING`) e saneamento seguro com controle de transações (`START TRANSACTION` / `COMMIT`).
+- Análise de logs de aplicação, payloads JSON e status HTTP (`504 Gateway Timeout`, condições de corrida).
+- Aplicação da metodologia dos **5 Porquês** e comunicação clara entre áreas de negócio e engenharia.
+- Templates padronizados de **Bug Report (escalonamento N3)** e **Runbook (Base de Conhecimento)**.
+
+**Tecnologias e Práticas:** SQL, MySQL, APIs REST, JSON, ITIL 4 e Markdown.
+
+[![Estudos de Caso](https://img.shields.io/badge/Explorar_Casos_no_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/fillipeoribeiro99/sustentacao-sistemas-case-studies)
+[![Templates](https://img.shields.io/badge/Templates_ITSM-2563EB?style=for-the-badge&logo=markdown&logoColor=white)](https://github.com/fillipeoribeiro99/sustentacao-sistemas-case-studies/tree/main/templates)
+
+---
+
+### 📊 02 — Análise de Vendas | Business Intelligence
 
 Projeto de análise de dados comerciais utilizando conceitos de Business Intelligence, Power BI, Power Query e DAX.
 
@@ -82,7 +104,7 @@ Projeto de análise de dados comerciais utilizando conceitos de Business Intelli
 
 ---
 
-### 🏦 02 — Banco Digital | Desenvolvimento Front-End
+### 🏦 03 — Banco Digital | Desenvolvimento Front-End
 
 Protótipo de banco digital desenvolvido para demonstrar habilidades em desenvolvimento web, design responsivo e experiência do usuário.
 
@@ -102,7 +124,7 @@ Protótipo de banco digital desenvolvido para demonstrar habilidades em desenvol
 
 ---
 
-### 🌱 03 — Eco Tech Entregas | Aplicação de Delivery
+### 🌱 04 — Eco Tech Entregas | Aplicação de Delivery
 
 Projeto de aplicação voltada ao conceito de entregas sustentáveis, combinando desenvolvimento de sistemas, experiência do usuário e organização de processos de compra.
 
@@ -119,7 +141,7 @@ Projeto de aplicação voltada ao conceito de entregas sustentáveis, combinando
 
 ---
 
-### 💻 04 — Portfólio Web
+### 💻 05 — Portfólio Web
 
 Website desenvolvido para apresentar meus projetos, conhecimentos técnicos e trajetória na área de tecnologia.
 
@@ -129,7 +151,7 @@ Website desenvolvido para apresentar meus projetos, conhecimentos técnicos e tr
 
 ---
 
-### 🗄️ 05 — Estudos em Banco de Dados
+### 🗄️ 06 — Estudos em Banco de Dados
 
 Repositório dedicado à prática de conceitos de banco de dados, modelagem, consultas e organização de informações.
 
@@ -153,19 +175,19 @@ Repositório dedicado à prática de conceitos de banco de dados, modelagem, con
 
 Estou ampliando meus conhecimentos em:
 
-- Análise de Dados e Business Intelligence.
-- SQL e modelagem de dados.
-- Visualização de informações e indicadores.
-- Computação em Nuvem, com estudos pela Escola da Nuvem.
-- Desenvolvimento de aplicações e boas práticas de programação.
+- Sustentação de Sistemas, análise de logs e troubleshooting em produção.
+- SQL avançado para diagnóstico, integridade e análise de dados.
+- Business Intelligence, visualização de indicadores e modelagem de dados.
+- Arquitetura de sistemas, APIs REST e computação em nuvem.
+- Desenvolvimento de aplicações web e boas práticas de documentação técnica.
 
-Acredito que a combinação entre estudo, prática e desenvolvimento de projetos é essencial para a evolução profissional.
+Acredito que a combinação entre estudo, prática e documentação estruturada é essencial para a evolução profissional.
 
 ---
 
 ## 🎯 Objetivo profissional
 
-Construir minha carreira na área de tecnologia, com foco em **Análise de Dados e Business Intelligence**, aplicando conhecimentos técnicos e analíticos para apoiar decisões, otimizar processos e desenvolver soluções orientadas por dados.
+Atuar na área de tecnologia em posições de **Sustentação de Sistemas / Suporte Técnico N2**, **Análise de Dados / BI** ou **Desenvolvimento Web**, aplicando pensamento analítico, organização de processos e domínio técnico para resolver problemas operacionais e gerar valor ao negócio.
 
 ---
 
